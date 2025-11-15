@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "mo_reactnative",
+    "slug": "mo_reactnative",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "moreactnative",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.mo_reactnative"
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8f9b55e9-84e8-4cd5-9c65-1ea539aaf04e"
+      }
+    }
+  }
+}
